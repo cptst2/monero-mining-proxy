@@ -1,4 +1,4 @@
-## Monero Mining Proxy
+# Monero Mining Proxy
 
 A high-performance Monero mining proxy written in Rust. Combines multiple computers for Monero mining by acting as an intermediary between your miners and the mining pool. All miner wallet addresses are transparently replaced with your configured address.
 
