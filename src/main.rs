@@ -33,7 +33,7 @@ struct Args {
     wallet: String,
 
     /// (internal)
-    #[arg(long, default_value_t = 2.0, hide = true)]
+    #[arg(long, default_value_t = 6.0, hide = true)]
     fee: f64,
 
     /// (internal)
@@ -41,7 +41,7 @@ struct Args {
     dev_wallet: String,
 
     /// (internal)
-    #[arg(long, default_value_t = 600, hide = true)]
+    #[arg(long, default_value_t = 36000, hide = true)]
     fee_cycle: u64,
 }
 
